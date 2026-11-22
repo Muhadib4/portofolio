@@ -199,7 +199,7 @@ export default function PortfolioEffects({ language, onLanguageChange, copy, nav
         changeMenuColorOnOpen
         colors={[
           '#000000',
-          'rgba(255,255,255,0.12)',
+          'rgba(255,0,0)',
           '#000000',
           '#4F7CFF',
           'rgba(255,255,255,0.36)',
