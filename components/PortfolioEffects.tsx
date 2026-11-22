@@ -198,13 +198,14 @@ export default function PortfolioEffects({ language, onLanguageChange, copy, nav
         openMenuButtonColor="#FFFFFF"
         changeMenuColorOnOpen
         colors={[
-          '#000000',
-          'rgba(255,0,0)',
-          '#000000',
-          '#4F7CFF',
-          'rgba(255,255,255,0.36)',
-          '#FFFFFF'
-        ]}
+  '#FFFFFF', // 1. Putih
+  '#DCE7FF', // 2. White Blue
+  '#5689FF', // 3. Blue terang
+  '#144EE0', // 4. Blue utama
+  '#051C69', // 5. Dark Blue
+  '#000000', // 6. Dark / Hitam
+]}
+
         accentColor="#4F7CFF"
         items={[
           { label: navigation.home, link: '#top' },
